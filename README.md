@@ -1,5 +1,5 @@
 <div align="center">
 
-<img src="assets/fetch.svg?v=1796356337" alt="atif@anom terminal" width="860" />
+<img src="assets/fetch.svg?v=1796393766" alt="atif@anom terminal" width="860" />
 
 </div>
